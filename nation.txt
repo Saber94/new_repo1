@@ -2,3 +2,7 @@ name of nations
 india
 paksitan
 africa
+
+australia
+new zeland
+america
